@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{fata} · Apprendre, créer, avancer</title>
+  <meta name="description" content="FATA.SCHOOL CI : la communauté pour apprendre, créer et avancer dans le développement.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="#accueil" aria-label="Accueil {fata}">{fata}</a>
+  <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">Menu</button>
+  <nav id="nav" aria-label="Navigation principale">
+    <a href="#communaute">La communauté</a>
+    <a href="#valeurs">Notre approche</a>
+    <a href="#masterclass">Masterclass</a>
+    <a href="#rejoindre" class="btn btn-small">Rejoindre</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="accueil">
+    <p class="hero-kicker">FATA.SCHOOL CI</p>
+    <h1>
+      <span>Apprendre.</span>
+      <span>Créer.</span>
+      <span class="hl">Avancer.</span>
+    </h1>
+    <p class="hero-text">Une communauté de développeurs qui se forment ensemble, partagent leurs projets et progressent à travers des masterclass et des ateliers pratiques.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#masterclass">Voir la prochaine masterclass</a>
+      <a class="link" href="https://fata.school" target="_blank" rel="noopener">Visiter fata.school</a>
+    </div>
+  </section>
+
+  <section class="section" id="communaute">
+    <h2>Une communauté qui construit ensemble</h2>
+    <div class="two-col">
+      <p>FATA.SCHOOL CI réunit des personnes qui veulent apprendre le développement et le pratiquer pour de vrai. On y suit des formations, on y pose ses questions et on y montre ce qu'on a construit.</p>
+      <p>Chaque semaine, la communauté se retrouve en ligne pour des sessions animées par des formateurs FATA. L'objectif : que chacun reparte avec une compétence qu'il peut utiliser dès le lendemain.</p>
+    </div>
+  </section>
+
+  <section class="section band" id="valeurs">
+    <h2>Notre approche</h2>
+    <div class="pillars">
+      <article>
+        <h3>Apprendre</h3>
+        <p>Des bases claires, expliquées par des formateurs, avec des exemples concrets plutôt que de la théorie seule.</p>
+      </article>
+      <article>
+        <h3>Créer</h3>
+        <p>On pratique à chaque session : installer, coder, publier. Les projets des membres servent de terrain d'entraînement.</p>
+      </article>
+      <article>
+        <h3>Avancer</h3>
+        <p>Les questions, les retours et le travail en équipe font progresser plus vite que d'apprendre seul.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="masterclass">
+    <h2>Masterclass Git &amp; GitHub</h2>
+    <p class="lead">Maîtriser la gestion de versions et la collaboration, avec Haidara Mamadou, formateur FATA.</p>
+
+    <dl class="infos">
+      <div><dt>Date</dt><dd>Dimanche 29 novembre 2026</dd></div>
+      <div><dt>Heure</dt><dd>20h00, heure de CI</dd></div>
+      <div><dt>Lieu</dt><dd>Google Meet</dd></div>
+    </dl>
+
+    <p class="countdown" id="countdown" aria-live="polite"></p>
+
+    <ol class="program" id="program">
+      <li>
+        <button aria-expanded="false"><span class="n">1</span>Théorie</button>
+        <div class="panel"><p>Comprendre à quoi sert la gestion de versions, ce qu'est un dépôt, un commit et une branche.</p></div>
+      </li>
+      <li>
+        <button aria-expanded="false"><span class="n">2</span>Installation et configuration</button>
+        <div class="panel"><p>Installer Git, vérifier avec <code>git --version</code>, puis configurer son nom et son e-mail.</p></div>
+      </li>
+      <li>
+        <button aria-expanded="false"><span class="n">3</span>Pratique individuelle</button>
+        <div class="panel"><p>Créer un dépôt local et utiliser <code>git init</code>, <code>git add</code>, <code>git commit</code>, <code>git status</code> et <code>git log</code>.</p></div>
+      </li>
+      <li>
+        <button aria-expanded="false"><span class="n">4</span>Collaboration sur GitHub</button>
+        <div class="panel"><p>Publier son travail, cloner un dépôt, travailler avec des branches et proposer des changements par pull request.</p></div>
+      </li>
+      <li>
+        <button aria-expanded="false"><span class="n">5</span>Questions et récapitulatif</button>
+        <div class="panel"><p>Un temps pour poser ses questions et revoir les commandes essentielles.</p></div>
+      </li>
+    </ol>
+
+    <button class="btn" id="copy-link" type="button">Copier le lien du Meet</button>
+    <span class="hint" id="copy-hint" role="status"></span>
+  </section>
+
+  <section class="section cta" id="rejoindre">
+    <h2>Rejoignez-nous et boostez vos compétences</h2>
+    <a class="btn btn-dark" href="https://fata.school" target="_blank" rel="noopener">Aller sur fata.school</a>
+  </section>
+</main>
+
+<footer>
+  <p><strong>{fata}</strong> · FATA.SCHOOL CI</p>
+  <p>Git &amp; GitHub : collaborez, construisez et innovez ensemble.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
